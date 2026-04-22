@@ -1,0 +1,7 @@
+Log Summary Report
+Log File: test_syslog.log
+Total Lines: 6
+Occurrences:
+  notify: 1
+  warn: 1
+  push: 1
